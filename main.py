@@ -1,5 +1,5 @@
 import argparse
-import CaptchaDestroyer
+from CaptchaDestroyer import CaptchaDestroyer
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
